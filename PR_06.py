@@ -1,14 +1,23 @@
+
 import sys
-from unicodedata import name
-def employee_details(name,employee_id,department,salary):
-return (f"Employee Name: {name}\nEmployee ID: {employee_id}\nDepartment: {department}\nSalary: ${salary}")  
 
+# Function to display employee details
+def employee_details(name, employee_id, department, salary):
+    return (f"Employee Name: {name}\n"
+            f"Employee ID: {employee_id}\n"
+            f"Department: {department}\n"
+            f"Salary: ${salary}")
+
+# Main program
 if __name__ == "__main__":
-    name=sys.argv[1]
-    employee_id=sys.argv[2]
-  	 department=sys.argv[3]
-    salary=sys.argv[4]
 
-print("\nEmployee Details:\n")
-print("-----------------------------")
-print(employee_details(name,employee_id,department,salary))
+    # Get details from command-line arguments
+    name = sys.argv[1]
+    employee_id = sys.argv[2]
+    department = sys.argv[3]
+    salary = sys.argv[4]
+
+    # Display employee details
+    print("\nEmployee Details:\n")
+    print("-----------------------------")
+    print(employee_details(name, employee_id, department, salary))
